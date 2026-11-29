@@ -1,0 +1,134 @@
+{
+ "cycle": "WLTC-3b (capped 126 km/h)",
+ "frames": 75606,
+ "duration_s": 1800.0,
+ "messages": {
+  "EVP_PackStatus": {
+   "id": "0x300",
+   "dlc": 8,
+   "cycle_ms": 100,
+   "signals": [
+    "PackVoltage",
+    "PackCurrent",
+    "SOC",
+    "PackState",
+    "ContactorPos",
+    "ContactorNeg",
+    "PrechargeRelay",
+    "HvilClosed",
+    "AliveCounter",
+    "BalancingActive",
+    "Checksum"
+   ]
+  },
+  "EVP_CellStats": {
+   "id": "0x301",
+   "dlc": 8,
+   "cycle_ms": 100,
+   "signals": [
+    "CellVoltageMax",
+    "CellVoltageMin",
+    "CellMaxIndex",
+    "CellMinIndex",
+    "TempMax",
+    "TempMin"
+   ]
+  },
+  "EVP_Limits": {
+   "id": "0x302",
+   "dlc": 8,
+   "cycle_ms": 100,
+   "signals": [
+    "DischargeCurrentLimit",
+    "ChargeCurrentLimit",
+    "DischargePowerLimit",
+    "ChargePowerLimit"
+   ]
+  },
+  "EVP_Energy": {
+   "id": "0x303",
+   "dlc": 8,
+   "cycle_ms": 1000,
+   "signals": [
+    "EnergyRemaining",
+    "EnergyNominal",
+    "SOH",
+    "CapacityEstimate"
+   ]
+  },
+  "EVP_ChargeRequest": {
+   "id": "0x304",
+   "dlc": 8,
+   "cycle_ms": 1000,
+   "signals": [
+    "ChargeVoltageRequest",
+    "ChargeCurrentRequest",
+    "TimeToSoc80",
+    "ChargeMode",
+    "ChargeComplete"
+   ]
+  },
+  "EVP_Faults": {
+   "id": "0x305",
+   "dlc": 8,
+   "cycle_ms": 100,
+   "signals": [
+    "FaultActive",
+    "FaultLatched",
+    "FaultEventCount",
+    "LastFault",
+    "AliveCounter",
+    "Checksum"
+   ]
+  },
+  "VCU_PackCommand": {
+   "id": "0x310",
+   "dlc": 2,
+   "cycle_ms": 100,
+   "signals": [
+    "RequestMode",
+    "ClearFaults",
+    "BalancingEnable",
+    "AliveCounter",
+    "Checksum"
+   ]
+  }
+ },
+ "bus_load": {
+  "bits_per_s": 6420.0,
+  "load_pct": 1.284,
+  "bitrate": 500000.0
+ },
+ "roundtrip": {
+  "sent": 75606,
+  "received": 75606,
+  "bad_crc": 0,
+  "worst_error_lsb": {
+   "EVP_PackStatus.PackVoltage": 0.4997824693361963,
+   "EVP_PackStatus.PackCurrent": 0.49981940628811117,
+   "EVP_PackStatus.SOC": 0.49966801686389317,
+   "EVP_PackStatus.PackState": 0.0,
+   "EVP_PackStatus.ContactorPos": 0.0,
+   "EVP_PackStatus.ContactorNeg": 0.0,
+   "EVP_PackStatus.HvilClosed": 0.0,
+   "EVP_CellStats.CellVoltageMax": 0.49996822171483046,
+   "EVP_CellStats.CellVoltageMin": 0.49974274697284216,
+   "EVP_CellStats.CellMaxIndex": 0.0,
+   "EVP_CellStats.CellMinIndex": 0.0,
+   "EVP_CellStats.TempMax": 0.4996803609530396,
+   "EVP_CellStats.TempMin": 0.4996803609530396,
+   "EVP_Limits.DischargeCurrentLimit": 0.0,
+   "EVP_Limits.ChargeCurrentLimit": 0.0,
+   "EVP_Limits.DischargePowerLimit": 0.49977521252770885,
+   "EVP_Limits.ChargePowerLimit": 0.49972109879306004,
+   "EVP_Energy.EnergyRemaining": 0.4995624667717635,
+   "EVP_Energy.EnergyNominal": 0.3999999999997783,
+   "EVP_Energy.SOH": 0.0,
+   "EVP_Energy.CapacityEstimate": 0.0,
+   "EVP_Faults.LastFault": 0.0
+  },
+  "max_error_lsb": 0.49996822171483046
+ },
+ "log_file": "results/can/ev_pack_wltc.log",
+ "log_lines": 75606
+}

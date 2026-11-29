@@ -1,0 +1,34 @@
+{
+ "cases": {
+  "WLTC-3b range, air (natural convection), 30 degC": {
+   "g_th_w_per_k": 4.0,
+   "t_amb_c": 30.0,
+   "t_max_c": 41.00601009796903,
+   "rise_k": 11.006010097969032,
+   "range_km": 126.79440277777778
+  },
+  "WLTC-3b range, air (natural convection), 40 degC": {
+   "g_th_w_per_k": 4.0,
+   "t_amb_c": 40.0,
+   "t_max_c": 51.00601009796908,
+   "rise_k": 11.006010097969082,
+   "range_km": 126.79440277777778
+  },
+  "WLTC-3b range, cold plate, 30 degC": {
+   "g_th_w_per_k": 60.0,
+   "t_amb_c": 30.0,
+   "t_max_c": 34.07949128306504,
+   "rise_k": 4.079491283065039,
+   "range_km": 126.79440277777778
+  },
+  "WLTC-3b range, cold plate, 40 degC": {
+   "g_th_w_per_k": 60.0,
+   "t_amb_c": 40.0,
+   "t_max_c": 44.07949128306502,
+   "rise_k": 4.079491283065018,
+   "range_km": 126.79440277777778
+  }
+ },
+ "heat_capacity_kj_per_k": 150.48,
+ "t_dis_max_c": 55.0
+}

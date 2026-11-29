@@ -1,0 +1,104 @@
+VERSION "ev-pack-powertrain-twin 1.0"
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	BA_DEF_DEF_
+	SIG_VALTYPE_
+
+BS_:
+
+BU_: PACK VCU CHG
+
+
+BO_ 768 EVP_PackStatus: 8 PACK
+ SG_ PackVoltage : 0|16@1+ (0.01,0) [0|655.35] "V" VCU,CHG
+ SG_ PackCurrent : 16|16@1- (0.1,0) [-3276.8|3276.7] "A" VCU,CHG
+ SG_ SOC : 32|8@1+ (0.5,0) [0|100] "%" VCU,CHG
+ SG_ PackState : 40|4@1+ (1,0) [0|7] "" VCU,CHG
+ SG_ ContactorPos : 44|1@1+ (1,0) [0|1] "" VCU
+ SG_ ContactorNeg : 45|1@1+ (1,0) [0|1] "" VCU
+ SG_ PrechargeRelay : 46|1@1+ (1,0) [0|1] "" VCU
+ SG_ HvilClosed : 47|1@1+ (1,0) [0|1] "" VCU
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] "" VCU
+ SG_ BalancingActive : 52|1@1+ (1,0) [0|1] "" VCU
+ SG_ Checksum : 56|8@1+ (1,0) [0|255] "" VCU
+
+BO_ 769 EVP_CellStats: 8 PACK
+ SG_ CellVoltageMax : 0|16@1+ (0.001,0) [0|65.535] "V" VCU
+ SG_ CellVoltageMin : 16|16@1+ (0.001,0) [0|65.535] "V" VCU
+ SG_ CellMaxIndex : 32|8@1+ (1,1) [1|256] "" VCU
+ SG_ CellMinIndex : 40|8@1+ (1,1) [1|256] "" VCU
+ SG_ TempMax : 48|8@1+ (1,-40) [-40|215] "degC" VCU
+ SG_ TempMin : 56|8@1+ (1,-40) [-40|215] "degC" VCU
+
+BO_ 770 EVP_Limits: 8 PACK
+ SG_ DischargeCurrentLimit : 0|16@1+ (0.1,0) [0|6553.5] "A" VCU
+ SG_ ChargeCurrentLimit : 16|16@1+ (0.1,0) [0|6553.5] "A" VCU,CHG
+ SG_ DischargePowerLimit : 32|16@1+ (0.01,0) [0|655.35] "kW" VCU
+ SG_ ChargePowerLimit : 48|16@1+ (0.01,0) [0|655.35] "kW" VCU,CHG
+
+BO_ 771 EVP_Energy: 8 PACK
+ SG_ EnergyRemaining : 0|16@1+ (0.01,0) [0|655.35] "kWh" VCU
+ SG_ EnergyNominal : 16|16@1+ (0.01,0) [0|655.35] "kWh" VCU
+ SG_ SOH : 32|8@1+ (0.5,0) [0|100] "%" VCU
+ SG_ CapacityEstimate : 40|16@1+ (0.01,0) [0|655.35] "Ah" VCU
+
+BO_ 772 EVP_ChargeRequest: 8 PACK
+ SG_ ChargeVoltageRequest : 0|16@1+ (0.1,0) [0|6553.5] "V" CHG
+ SG_ ChargeCurrentRequest : 16|16@1+ (0.1,0) [0|6553.5] "A" CHG
+ SG_ TimeToSoc80 : 32|16@1+ (1,0) [0|65535] "s" VCU,CHG
+ SG_ ChargeMode : 48|2@1+ (1,0) [0|3] "" VCU,CHG
+ SG_ ChargeComplete : 50|1@1+ (1,0) [0|1] "" VCU,CHG
+
+BO_ 773 EVP_Faults: 8 PACK
+ SG_ FaultActive : 0|16@1+ (1,0) [0|65535] "" VCU
+ SG_ FaultLatched : 16|16@1+ (1,0) [0|65535] "" VCU
+ SG_ FaultEventCount : 32|8@1+ (1,0) [0|255] "" VCU
+ SG_ LastFault : 40|8@1+ (1,0) [0|255] "" VCU
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] "" VCU
+ SG_ Checksum : 56|8@1+ (1,0) [0|255] "" VCU
+
+BO_ 784 VCU_PackCommand: 2 VCU
+ SG_ RequestMode : 0|2@1+ (1,0) [0|3] "" PACK
+ SG_ ClearFaults : 2|1@1+ (1,0) [0|1] "" PACK
+ SG_ BalancingEnable : 3|1@1+ (1,0) [0|1] "" PACK
+ SG_ AliveCounter : 4|4@1+ (1,0) [0|15] "" PACK
+ SG_ Checksum : 8|8@1+ (1,0) [0|255] "" PACK
+
+
+CM_ BU_ PACK "Traction pack BMS of the Ambassador EV twin (100+ series cells)";
+CM_ BU_ VCU "Vehicle control unit";
+CM_ BU_ CHG "DC charger gateway (CCS2 EVCC side)";
+CM_ BO_ 768 "Pack summary. Checksum = CRC-8 SAE J1850 (poly 0x1D, init 0xFF, xor 0xFF) over bytes 0..6, same as projects/bms-firmware-rtos.";
+CM_ SG_ 768 PackCurrent "Positive = discharge, negative = charge.";
+CM_ SG_ 768 PackState "0 INIT, 1 IDLE, 2 PRECHARGE, 3 CHARGE, 4 DRIVE, 5 FAULT, 6 WELD_CHECK";
+CM_ BO_ 769 "Cell extremes; index is 8 bit because the pack has more than 16 series cells.";
+CM_ BO_ 770 "Allowed currents/powers right now (0 when the contactors are open); the inverter clamps regen to ChargeCurrentLimit.";
+CM_ SG_ 772 ChargeMode "0 none, 1 AC (OBC), 2 DC CC, 3 DC CV";
+CM_ SG_ 773 FaultActive "Bit 0 OV, 1 UV, 2 OT_CHG, 3 OT_DIS, 4 UT_CHG, 5 OC_CHG, 6 OC_DIS_PULSE, 7 OC_DIS_CONT, 8 PRECHARGE_TIMEOUT, 9 HVIL, 10 WELD_KPOS, 11 CMD_TIMEOUT";
+CM_ BO_ 784 "Expected every 100 ms. Checksum = CRC-8 SAE J1850 over byte 0.";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "Baudrate" INT 0 1000000;
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 65535;
+BA_DEF_ BO_ "GenMsgSendType" STRING ;
+BA_DEF_DEF_ "BusType" "CAN";
+BA_DEF_DEF_ "Baudrate" 500000;
+BA_DEF_DEF_ "GenMsgCycleTime" 0;
+BA_DEF_DEF_ "GenMsgSendType" "Cyclic";
+BA_ "BusType" "CAN";
+BA_ "GenMsgCycleTime" BO_ 768 100;
+BA_ "GenMsgCycleTime" BO_ 769 100;
+BA_ "GenMsgCycleTime" BO_ 770 100;
+BA_ "GenMsgCycleTime" BO_ 771 1000;
+BA_ "GenMsgCycleTime" BO_ 772 1000;
+BA_ "GenMsgCycleTime" BO_ 773 100;
+BA_ "GenMsgSendType" BO_ 773 "CyclicAndSpontaneous";
+BA_ "GenMsgCycleTime" BO_ 784 100;
+VAL_ 768 PackState 0 "INIT" 1 "IDLE" 2 "PRECHARGE" 3 "CHARGE" 4 "DRIVE" 5 "FAULT" 6 "WELD_CHECK" ;
+VAL_ 772 ChargeMode 0 "NONE" 1 "AC" 2 "DC_CC" 3 "DC_CV" ;
+VAL_ 784 RequestMode 0 "STANDBY" 1 "DRIVE" 2 "CHARGE" ;

@@ -1,0 +1,323 @@
+{
+ "matlab_version": "26.2.0.3468271 (R2026b) Update 2",
+ "date": "24-Nov-2026 15:58:54",
+ "steps": {
+  "calc_sizing": "ran",
+  "calc_range": "ran",
+  "calc_charge": "ran",
+  "calc_ekf": "ran",
+  "calc_foc_design": "ran",
+  "build_pack_model": "ran",
+  "build_pack_simscape": "ran",
+  "build_foc_model": "ran",
+  "build_foc_simscape": "ran"
+ },
+ "rows": [
+  {
+   "step": "calc_sizing",
+   "name": "pack energy nominal (kWh)",
+   "matlab": 25.536,
+   "python": 25.536,
+   "rel_err": 0,
+   "tol_rel": 1e-09,
+   "ok": true
+  },
+  {
+   "step": "calc_sizing",
+   "name": "pack energy usable (kWh)",
+   "matlab": 20.428800000000003,
+   "python": 20.428800000000003,
+   "rel_err": 0,
+   "tol_rel": 1e-09,
+   "ok": true
+  },
+  {
+   "step": "calc_sizing",
+   "name": "pack voltage nominal (V)",
+   "matlab": 243.20000000000002,
+   "python": 243.20000000000002,
+   "rel_err": 0,
+   "tol_rel": 1e-09,
+   "ok": true
+  },
+  {
+   "step": "calc_sizing",
+   "name": "pack voltage min (V)",
+   "matlab": 190,
+   "python": 190,
+   "rel_err": 0,
+   "tol_rel": 1e-09,
+   "ok": true
+  },
+  {
+   "step": "calc_sizing",
+   "name": "pack voltage max (V)",
+   "matlab": 277.4,
+   "python": 277.4,
+   "rel_err": 0,
+   "tol_rel": 1e-09,
+   "ok": true
+  },
+  {
+   "step": "calc_sizing",
+   "name": "pack mass (kg)",
+   "matlab": 214.97142857142856,
+   "python": 214.97142857142856,
+   "rel_err": 0,
+   "tol_rel": 1e-09,
+   "ok": true
+  },
+  {
+   "step": "calc_sizing",
+   "name": "pack cost (USD)",
+   "matlab": 4136.832,
+   "python": 4136.832,
+   "rel_err": 0,
+   "tol_rel": 1e-09,
+   "ok": true
+  },
+  {
+   "step": "calc_range",
+   "name": "MIDC range (km)",
+   "matlab": 163.26569001836094,
+   "python": 163.26569001836106,
+   "rel_err": 6.963302437201023e-16,
+   "tol_rel": 0.005,
+   "ok": true
+  },
+  {
+   "step": "calc_range",
+   "name": "MIDC Wh/km",
+   "matlab": 124.7933134181347,
+   "python": 124.7933134181346,
+   "rel_err": 7.971259058817366e-16,
+   "tol_rel": 0.005,
+   "ok": true
+  },
+  {
+   "step": "calc_range",
+   "name": "MIDC pack T max (degC)",
+   "matlab": 35.32442071955928,
+   "python": 35.32442071955928,
+   "rel_err": 0,
+   "tol_rel": 0.01,
+   "ok": true
+  },
+  {
+   "step": "calc_range",
+   "name": "WLTC range (km)",
+   "matlab": 126.79440277777778,
+   "python": 126.79440277777778,
+   "rel_err": 0,
+   "tol_rel": 0.005,
+   "ok": true
+  },
+  {
+   "step": "calc_range",
+   "name": "WLTC Wh/km",
+   "matlab": 158.77797743066284,
+   "python": 158.77797743066287,
+   "rel_err": 1.7900284340638834e-16,
+   "tol_rel": 0.005,
+   "ok": true
+  },
+  {
+   "step": "calc_range",
+   "name": "WLTC pack T max (degC)",
+   "matlab": 41.006010097969025,
+   "python": 41.00601009796903,
+   "rel_err": 1.7327770589299355e-16,
+   "tol_rel": 0.01,
+   "ok": true
+  },
+  {
+   "step": "calc_charge",
+   "name": "DC 30 kW 20->80 % time (min)",
+   "matlab": 36.083333333333336,
+   "python": 36.083333333333336,
+   "rel_err": 0,
+   "tol_rel": 0.01,
+   "ok": true
+  },
+  {
+   "step": "calc_ekf",
+   "name": "EKF SOC RMSE, UDDS low start (%)",
+   "matlab": 0.27574123955129726,
+   "python": 0.27574552552909154,
+   "rel_err": 1.5543236054543232e-05,
+   "tol_rel": 0.02,
+   "ok": true
+  },
+  {
+   "step": "calc_ekf",
+   "name": "CC SOC RMSE, UDDS low start (%)",
+   "matlab": 22.44303597341015,
+   "python": 22.44303377226564,
+   "rel_err": 9.807695935586301e-08,
+   "tol_rel": 0.0001,
+   "ok": true
+  },
+  {
+   "step": "calc_foc_design",
+   "name": "current loop Kp (V/A)",
+   "matlab": 0.13823007675795088,
+   "python": 0.13823007675795088,
+   "rel_err": 0,
+   "tol_rel": 1e-09,
+   "ok": true
+  },
+  {
+   "step": "calc_foc_design",
+   "name": "current loop Ki (V/(A s))",
+   "matlab": 24.10828828473496,
+   "python": 24.10828828473496,
+   "rel_err": 0,
+   "tol_rel": 1e-09,
+   "ok": true
+  },
+  {
+   "step": "calc_foc_design",
+   "name": "crossover (Hz)",
+   "matlab": 500.0000000000019,
+   "python": 499.9999999999998,
+   "rel_err": 4.206412995699795e-15,
+   "tol_rel": 0.01,
+   "ok": true
+  },
+  {
+   "step": "calc_foc_design",
+   "name": "phase margin (deg)",
+   "matlab": 63.00000290800119,
+   "python": 63.000002908001306,
+   "rel_err": 1.8045528964122835e-15,
+   "tol_rel": 0.01,
+   "ok": true
+  },
+  {
+   "step": "calc_foc_design",
+   "name": "gain margin (dB)",
+   "matlab": 10.45873674966864,
+   "python": 10.458750073294956,
+   "rel_err": 1.2739214746156631e-06,
+   "tol_rel": 0.02,
+   "ok": true
+  },
+  {
+   "step": "calc_foc_design",
+   "name": "closed-loop -3 dB bandwidth (Hz)",
+   "matlab": 1081.9111743511287,
+   "python": 1083.9978821816965,
+   "rel_err": 0.0019250109846782962,
+   "tol_rel": 0.02,
+   "ok": true
+  },
+  {
+   "step": "build_pack_model",
+   "name": "Simulink 2-RC pack end SOC",
+   "matlab": 0.6530642985214598,
+   "python": 0.653064,
+   "rel_err": 4.5710904256541044e-07,
+   "tol_rel": 0.001,
+   "ok": true
+  },
+  {
+   "step": "build_pack_model",
+   "name": "Simulink 2-RC pack min voltage (V)",
+   "matlab": 237.2875723023922,
+   "python": 237.288837,
+   "rel_err": 5.329781307027033e-06,
+   "tol_rel": 0.002,
+   "ok": true
+  },
+  {
+   "step": "build_pack_model",
+   "name": "Simulink 2-RC pack voltage RMSE vs Python (V)",
+   "matlab": 0.0004705970775174269,
+   "python": 0,
+   "rel_err": 2119380822949.1282,
+   "tol_rel": null,
+   "ok": true
+  },
+  {
+   "step": "build_pack_simscape",
+   "name": "Simscape 2-RC pack end SOC",
+   "matlab": 0.6530681555081556,
+   "python": 0.653064,
+   "rel_err": 6.3630948200771405e-06,
+   "tol_rel": 0.001,
+   "ok": true
+  },
+  {
+   "step": "build_pack_simscape",
+   "name": "Simscape 2-RC pack min voltage (V)",
+   "matlab": 248.66179292667087,
+   "python": 247.835709,
+   "rel_err": 0.003333191693820286,
+   "tol_rel": 0.002,
+   "ok": false
+  },
+  {
+   "step": "build_pack_simscape",
+   "name": "Simscape 2-RC pack voltage RMSE vs Python (V)",
+   "matlab": 1.2781941979990152,
+   "python": 0,
+   "rel_err": 5756474913815495.0,
+   "tol_rel": null,
+   "ok": true
+  },
+  {
+   "step": "build_foc_model",
+   "name": "iq step rise 10-90 % at 0 rpm (ms)",
+   "matlab": 0.32032509588039715,
+   "python": 0.32035291155127305,
+   "rel_err": 8.682821311410193e-05,
+   "tol_rel": 0.1,
+   "ok": true
+  },
+  {
+   "step": "build_foc_model",
+   "name": "iq step overshoot at 0 rpm (%)",
+   "matlab": 2.174849388352662,
+   "python": 2.1748493882794984,
+   "rel_err": 3.364081104516248e-11,
+   "tol_rel": 0.5,
+   "ok": true
+  },
+  {
+   "step": "build_foc_model",
+   "name": "iq step rise 10-90 % at 5500 rpm (ms)",
+   "matlab": 0.26503186681904567,
+   "python": 0.27128283813398724,
+   "rel_err": 0.023042265990501756,
+   "tol_rel": 0.1,
+   "ok": true
+  },
+  {
+   "step": "build_foc_model",
+   "name": "iq step overshoot at 5500 rpm (%)",
+   "matlab": 11.445137111784964,
+   "python": 11.443948656321258,
+   "rel_err": 0.00010385012196382526,
+   "tol_rel": 0.5,
+   "ok": true
+  },
+  {
+   "step": "build_foc_simscape",
+   "name": "Simscape PMSM iq settles to 80 A at 0 rpm",
+   "matlab": 72.98989295687403,
+   "python": 80,
+   "rel_err": 0.08762633803907463,
+   "tol_rel": 0.03,
+   "ok": false
+  },
+  {
+   "step": "build_foc_simscape",
+   "name": "Simscape PMSM iq settles to 80 A at 5500 rpm",
+   "matlab": -106.24492613055997,
+   "python": 80,
+   "rel_err": 2.328061576632,
+   "tol_rel": 0.03,
+   "ok": false
+  }
+ ]
+}

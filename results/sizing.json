@@ -1,0 +1,2087 @@
+{
+ "cycle_for_sizing": "MIDC",
+ "requirements": {
+  "range_midc": 150.0,
+  "range_margin": 1.03,
+  "top_speed": 120.0,
+  "cont_speed": 100.0,
+  "t_0_60": 10.0,
+  "grade_start": 0.2,
+  "soc_hi": 0.9,
+  "soc_lo": 0.1
+ },
+ "chosen": {
+  "LFP": {
+   "n_s": 76,
+   "n_p": 1
+  },
+  "NMC": {
+   "n_s": 84,
+   "n_p": 14
+  }
+ },
+ "compare": {
+  "LFP": {
+   "cell": "LFP_EVE_LF105",
+   "n_s": 76,
+   "n_p": 1,
+   "n_cells": 76,
+   "e_nom_kwh": 25.536,
+   "e_usable_kwh": 20.428800000000003,
+   "v_nom": 243.20000000000002,
+   "v_min": 190.0,
+   "v_max": 277.4,
+   "q_ah": 105.0,
+   "cell_mass_kg": 150.48,
+   "pack_mass_kg": 214.97142857142856,
+   "i_cont_a": 105.0,
+   "i_pulse_a": 315.0,
+   "i_chg_max_a": 105.0,
+   "cost_usd": 4136.832,
+   "soc_lo": 0.1,
+   "soc_hi": 0.9,
+   "wh_per_km_midc": 125.16571271173066,
+   "range_est_km": 163.21402688809516,
+   "pack_volume_l": 145.73653676000004,
+   "wh_per_kg_pack": 118.7878787878788,
+   "cycle_life": 3500.0,
+   "life_km_to_80pct": 571249.0941083331,
+   "cost_inr": 347493.88800000004,
+   "cost_usd_per_1000km_life": 7.2417305211787015,
+   "charge_t_max_c": 55.0,
+   "payload_kg": 342.1285714285714,
+   "i_cont_req_a": 86.69695373145869,
+   "feasible": "ok",
+   "gear_high": 7.487761690356016,
+   "gear_low": 10.877613867712999
+  },
+  "NMC": {
+   "cell": "NMC_SAMSUNG_50E",
+   "n_s": 84,
+   "n_p": 14,
+   "n_cells": 1176,
+   "e_nom_kwh": 20.917512,
+   "e_usable_kwh": 18.825760799999998,
+   "v_nom": 304.92,
+   "v_min": 210.0,
+   "v_max": 352.8,
+   "q_ah": 68.60000000000001,
+   "cell_mass_kg": 81.73200000000001,
+   "pack_mass_kg": 116.76000000000003,
+   "i_cont_a": 137.20000000000002,
+   "i_pulse_a": 205.8,
+   "i_chg_max_a": 68.60000000000001,
+   "cost_usd": 5354.883072,
+   "soc_lo": 0.04999999999999999,
+   "soc_hi": 0.95,
+   "wh_per_km_midc": 121.77808745158916,
+   "range_est_km": 154.5907083446672,
+   "pack_volume_l": 59.05794421083643,
+   "wh_per_kg_pack": 179.14964028776973,
+   "cycle_life": 500.0,
+   "life_km_to_80pct": 77295.35417233361,
+   "cost_inr": 449810.178048,
+   "cost_usd_per_1000km_life": 69.27820086134851,
+   "charge_t_max_c": 45.0,
+   "payload_kg": 440.3399999999999,
+   "i_cont_req_a": 73.81606645271665,
+   "feasible": "ok",
+   "gear_high": 7.487761690356016,
+   "gear_low": 10.877613867712999
+  }
+ },
+ "sweep": {
+  "LFP": [
+   {
+    "n_s": 70,
+    "n_p": 1,
+    "e_nom_kwh": 23.52,
+    "range_est_km": 151.48415262738226,
+    "pack_mass_kg": 198.0,
+    "cost_usd": 3810.24,
+    "payload_kg": 359.0999999999999,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 72,
+    "n_p": 1,
+    "e_nom_kwh": 24.192,
+    "range_est_km": 155.40798906407332,
+    "pack_mass_kg": 203.65714285714287,
+    "cost_usd": 3919.104,
+    "payload_kg": 353.44285714285706,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 74,
+    "n_p": 1,
+    "e_nom_kwh": 24.864,
+    "range_est_km": 159.32119835675368,
+    "pack_mass_kg": 209.31428571428575,
+    "cost_usd": 4027.9680000000003,
+    "payload_kg": 347.7857142857142,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 76,
+    "n_p": 1,
+    "e_nom_kwh": 25.536,
+    "range_est_km": 163.21402688809516,
+    "pack_mass_kg": 214.97142857142856,
+    "cost_usd": 4136.832,
+    "payload_kg": 342.1285714285714,
+    "why": "ok"
+   },
+   {
+    "n_s": 78,
+    "n_p": 1,
+    "e_nom_kwh": 26.208,
+    "range_est_km": 167.11554808823965,
+    "pack_mass_kg": 220.62857142857143,
+    "cost_usd": 4245.696,
+    "payload_kg": 336.47142857142853,
+    "why": "ok"
+   },
+   {
+    "n_s": 80,
+    "n_p": 1,
+    "e_nom_kwh": 26.88,
+    "range_est_km": 171.02750930808403,
+    "pack_mass_kg": 226.2857142857143,
+    "cost_usd": 4354.5599999999995,
+    "payload_kg": 330.8142857142857,
+    "why": "ok"
+   },
+   {
+    "n_s": 82,
+    "n_p": 1,
+    "e_nom_kwh": 27.552,
+    "range_est_km": 174.92194277853574,
+    "pack_mass_kg": 231.94285714285715,
+    "cost_usd": 4463.424,
+    "payload_kg": 325.15714285714284,
+    "why": "ok"
+   },
+   {
+    "n_s": 84,
+    "n_p": 1,
+    "e_nom_kwh": 28.224,
+    "range_est_km": 178.80250160450814,
+    "pack_mass_kg": 237.6,
+    "cost_usd": 4572.2880000000005,
+    "payload_kg": 319.5,
+    "why": "ok"
+   },
+   {
+    "n_s": 86,
+    "n_p": 1,
+    "e_nom_kwh": 28.896,
+    "range_est_km": 182.66955645036182,
+    "pack_mass_kg": 243.25714285714287,
+    "cost_usd": 4681.152,
+    "payload_kg": 313.84285714285716,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 1,
+    "e_nom_kwh": 29.568,
+    "range_est_km": 186.51959018512233,
+    "pack_mass_kg": 248.91428571428574,
+    "cost_usd": 4790.0160000000005,
+    "payload_kg": 308.1857142857143,
+    "why": "ok"
+   },
+   {
+    "n_s": 90,
+    "n_p": 1,
+    "e_nom_kwh": 30.24,
+    "range_est_km": 190.35260738238813,
+    "pack_mass_kg": 254.57142857142858,
+    "cost_usd": 4898.88,
+    "payload_kg": 302.52857142857147,
+    "why": "ok"
+   },
+   {
+    "n_s": 92,
+    "n_p": 1,
+    "e_nom_kwh": 30.912,
+    "range_est_km": 194.16843870507134,
+    "pack_mass_kg": 260.22857142857146,
+    "cost_usd": 5007.744,
+    "payload_kg": 296.8714285714286,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 94,
+    "n_p": 1,
+    "e_nom_kwh": 31.584,
+    "range_est_km": 197.96696459561116,
+    "pack_mass_kg": 265.8857142857143,
+    "cost_usd": 5116.608,
+    "payload_kg": 291.2142857142858,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 96,
+    "n_p": 1,
+    "e_nom_kwh": 32.256,
+    "range_est_km": 201.7486598869072,
+    "pack_mass_kg": 271.54285714285714,
+    "cost_usd": 5225.472,
+    "payload_kg": 285.55714285714294,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 98,
+    "n_p": 1,
+    "e_nom_kwh": 32.928,
+    "range_est_km": 205.51366597926125,
+    "pack_mass_kg": 277.2,
+    "cost_usd": 5334.335999999999,
+    "payload_kg": 279.9000000000001,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 100,
+    "n_p": 1,
+    "e_nom_kwh": 33.6,
+    "range_est_km": 209.2620864092928,
+    "pack_mass_kg": 282.8571428571429,
+    "cost_usd": 5443.2,
+    "payload_kg": 274.24285714285725,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 102,
+    "n_p": 1,
+    "e_nom_kwh": 34.272,
+    "range_est_km": 212.9939159906529,
+    "pack_mass_kg": 288.51428571428573,
+    "cost_usd": 5552.063999999999,
+    "payload_kg": 268.5857142857144,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 104,
+    "n_p": 1,
+    "e_nom_kwh": 34.944,
+    "range_est_km": 216.70904418637872,
+    "pack_mass_kg": 294.1714285714286,
+    "cost_usd": 5660.928000000001,
+    "payload_kg": 262.92857142857156,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 106,
+    "n_p": 1,
+    "e_nom_kwh": 35.616,
+    "range_est_km": 220.40742596803844,
+    "pack_mass_kg": 299.8285714285714,
+    "cost_usd": 5769.792,
+    "payload_kg": 257.2714285714287,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 108,
+    "n_p": 1,
+    "e_nom_kwh": 36.288,
+    "range_est_km": 224.08944813970564,
+    "pack_mass_kg": 305.4857142857143,
+    "cost_usd": 5878.655999999999,
+    "payload_kg": 251.61428571428564,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 110,
+    "n_p": 1,
+    "e_nom_kwh": 36.96,
+    "range_est_km": 227.7551383514334,
+    "pack_mass_kg": 311.14285714285717,
+    "cost_usd": 5987.52,
+    "payload_kg": 245.9571428571428,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 112,
+    "n_p": 1,
+    "e_nom_kwh": 37.632,
+    "range_est_km": 231.4046153894891,
+    "pack_mass_kg": 316.8,
+    "cost_usd": 6096.384,
+    "payload_kg": 240.29999999999995,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 114,
+    "n_p": 1,
+    "e_nom_kwh": 38.304,
+    "range_est_km": 235.03793262977678,
+    "pack_mass_kg": 322.45714285714286,
+    "cost_usd": 6205.2480000000005,
+    "payload_kg": 234.6428571428571,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 116,
+    "n_p": 1,
+    "e_nom_kwh": 38.976,
+    "range_est_km": 238.6551785853428,
+    "pack_mass_kg": 328.11428571428576,
+    "cost_usd": 6314.112,
+    "payload_kg": 228.98571428571427,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 118,
+    "n_p": 1,
+    "e_nom_kwh": 39.648,
+    "range_est_km": 242.25640326587023,
+    "pack_mass_kg": 333.7714285714286,
+    "cost_usd": 6422.976000000001,
+    "payload_kg": 223.32857142857142,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 120,
+    "n_p": 1,
+    "e_nom_kwh": 40.32,
+    "range_est_km": 245.84171192417324,
+    "pack_mass_kg": 339.42857142857144,
+    "cost_usd": 6531.84,
+    "payload_kg": 217.67142857142858,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 122,
+    "n_p": 1,
+    "e_nom_kwh": 40.992,
+    "range_est_km": 249.41108771262543,
+    "pack_mass_kg": 345.0857142857143,
+    "cost_usd": 6640.704,
+    "payload_kg": 212.01428571428573,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 70,
+    "n_p": 2,
+    "e_nom_kwh": 47.04,
+    "range_est_km": 285.0869436880763,
+    "pack_mass_kg": 396.0,
+    "cost_usd": 7620.48,
+    "payload_kg": 161.0999999999999,
+    "why": "OCV at soc_lo below system minimum; payload < 4 adults"
+   },
+   {
+    "n_s": 72,
+    "n_p": 2,
+    "e_nom_kwh": 48.384,
+    "range_est_km": 292.00413348180746,
+    "pack_mass_kg": 407.31428571428575,
+    "cost_usd": 7838.208,
+    "payload_kg": 149.78571428571422,
+    "why": "OCV at soc_lo below system minimum; payload < 4 adults"
+   },
+   {
+    "n_s": 74,
+    "n_p": 2,
+    "e_nom_kwh": 49.728,
+    "range_est_km": 298.87327212466045,
+    "pack_mass_kg": 418.6285714285715,
+    "cost_usd": 8055.936000000001,
+    "payload_kg": 138.47142857142853,
+    "why": "OCV at soc_lo below system minimum; payload < 4 adults"
+   },
+   {
+    "n_s": 76,
+    "n_p": 2,
+    "e_nom_kwh": 51.072,
+    "range_est_km": 305.68229579139415,
+    "pack_mass_kg": 429.9428571428571,
+    "cost_usd": 8273.664,
+    "payload_kg": 127.15714285714284,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 78,
+    "n_p": 2,
+    "e_nom_kwh": 52.416,
+    "range_est_km": 312.4918968469397,
+    "pack_mass_kg": 441.25714285714287,
+    "cost_usd": 8491.392,
+    "payload_kg": 115.84285714285716,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 80,
+    "n_p": 2,
+    "e_nom_kwh": 53.76,
+    "range_est_km": 319.28717893265406,
+    "pack_mass_kg": 452.5714285714286,
+    "cost_usd": 8709.119999999999,
+    "payload_kg": 104.52857142857147,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 82,
+    "n_p": 2,
+    "e_nom_kwh": 55.104,
+    "range_est_km": 326.02891927455573,
+    "pack_mass_kg": 463.8857142857143,
+    "cost_usd": 8926.848,
+    "payload_kg": 93.21428571428578,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 84,
+    "n_p": 2,
+    "e_nom_kwh": 56.448,
+    "range_est_km": 332.72563446918616,
+    "pack_mass_kg": 475.2,
+    "cost_usd": 9144.576000000001,
+    "payload_kg": 81.90000000000009,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 86,
+    "n_p": 2,
+    "e_nom_kwh": 57.792,
+    "range_est_km": 339.3768541217585,
+    "pack_mass_kg": 486.51428571428573,
+    "cost_usd": 9362.304,
+    "payload_kg": 70.5857142857144,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 88,
+    "n_p": 2,
+    "e_nom_kwh": 59.136,
+    "range_est_km": 345.9766027409122,
+    "pack_mass_kg": 497.8285714285715,
+    "cost_usd": 9580.032000000001,
+    "payload_kg": 59.27142857142849,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 90,
+    "n_p": 2,
+    "e_nom_kwh": 60.48,
+    "range_est_km": 352.52551194200754,
+    "pack_mass_kg": 509.14285714285717,
+    "cost_usd": 9797.76,
+    "payload_kg": 47.9571428571428,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 92,
+    "n_p": 2,
+    "e_nom_kwh": 61.824,
+    "range_est_km": 359.0239620254968,
+    "pack_mass_kg": 520.4571428571429,
+    "cost_usd": 10015.488,
+    "payload_kg": 36.64285714285711,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 94,
+    "n_p": 2,
+    "e_nom_kwh": 63.168,
+    "range_est_km": 365.4721739311898,
+    "pack_mass_kg": 531.7714285714286,
+    "cost_usd": 10233.216,
+    "payload_kg": 25.328571428571422,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 96,
+    "n_p": 2,
+    "e_nom_kwh": 64.512,
+    "range_est_km": 371.8701757363944,
+    "pack_mass_kg": 543.0857142857143,
+    "cost_usd": 10450.944,
+    "payload_kg": 14.014285714285734,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 98,
+    "n_p": 2,
+    "e_nom_kwh": 65.856,
+    "range_est_km": 378.2181128195917,
+    "pack_mass_kg": 554.4,
+    "cost_usd": 10668.671999999999,
+    "payload_kg": 2.7000000000000455,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 100,
+    "n_p": 2,
+    "e_nom_kwh": 67.2,
+    "range_est_km": 384.516294798857,
+    "pack_mass_kg": 565.7142857142858,
+    "cost_usd": 10886.4,
+    "payload_kg": -8.61428571428587,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 102,
+    "n_p": 2,
+    "e_nom_kwh": 68.544,
+    "range_est_km": 390.7646269034841,
+    "pack_mass_kg": 577.0285714285715,
+    "cost_usd": 11104.127999999999,
+    "payload_kg": -19.92857142857156,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 104,
+    "n_p": 2,
+    "e_nom_kwh": 69.888,
+    "range_est_km": 396.9626261009698,
+    "pack_mass_kg": 588.3428571428572,
+    "cost_usd": 11321.856000000002,
+    "payload_kg": -31.242857142857247,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 106,
+    "n_p": 2,
+    "e_nom_kwh": 71.232,
+    "range_est_km": 403.11220199906916,
+    "pack_mass_kg": 599.6571428571428,
+    "cost_usd": 11539.584,
+    "payload_kg": -42.557142857142935,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 108,
+    "n_p": 2,
+    "e_nom_kwh": 72.576,
+    "range_est_km": 409.21353695296074,
+    "pack_mass_kg": 610.9714285714286,
+    "cost_usd": 11757.311999999998,
+    "payload_kg": -53.87142857142862,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 110,
+    "n_p": 2,
+    "e_nom_kwh": 73.92,
+    "range_est_km": 415.26458173421435,
+    "pack_mass_kg": 622.2857142857143,
+    "cost_usd": 11975.04,
+    "payload_kg": -65.18571428571431,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 112,
+    "n_p": 2,
+    "e_nom_kwh": 75.264,
+    "range_est_km": 421.2684347107373,
+    "pack_mass_kg": 633.6,
+    "cost_usd": 12192.768,
+    "payload_kg": -76.5,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 114,
+    "n_p": 2,
+    "e_nom_kwh": 76.608,
+    "range_est_km": 427.2252773696924,
+    "pack_mass_kg": 644.9142857142857,
+    "cost_usd": 12410.496000000001,
+    "payload_kg": -87.81428571428569,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 116,
+    "n_p": 2,
+    "e_nom_kwh": 77.952,
+    "range_est_km": 433.1354128812327,
+    "pack_mass_kg": 656.2285714285715,
+    "cost_usd": 12628.224,
+    "payload_kg": -99.12857142857138,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 118,
+    "n_p": 2,
+    "e_nom_kwh": 79.296,
+    "range_est_km": 438.99877539194614,
+    "pack_mass_kg": 667.5428571428572,
+    "cost_usd": 12845.952000000001,
+    "payload_kg": -110.44285714285706,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 120,
+    "n_p": 2,
+    "e_nom_kwh": 80.64,
+    "range_est_km": 444.81695794271394,
+    "pack_mass_kg": 678.8571428571429,
+    "cost_usd": 13063.68,
+    "payload_kg": -121.75714285714275,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 122,
+    "n_p": 2,
+    "e_nom_kwh": 81.984,
+    "range_est_km": 450.590645646607,
+    "pack_mass_kg": 690.1714285714286,
+    "cost_usd": 13281.408,
+    "payload_kg": -133.07142857142844,
+    "why": "payload < 4 adults"
+   }
+  ],
+  "NMC": [
+   {
+    "n_s": 60,
+    "n_p": 8,
+    "e_nom_kwh": 8.53776,
+    "range_est_km": 64.02929288524012,
+    "pack_mass_kg": 47.65714285714286,
+    "cost_usd": 2185.66656,
+    "payload_kg": 509.44285714285706,
+    "why": "OCV at soc_lo below system minimum; range short; continuous current at 100 km/h over cell rating"
+   },
+   {
+    "n_s": 64,
+    "n_p": 8,
+    "e_nom_kwh": 9.106944,
+    "range_est_km": 68.20325198032805,
+    "pack_mass_kg": 50.83428571428572,
+    "cost_usd": 2331.377664,
+    "payload_kg": 506.26571428571424,
+    "why": "OCV at soc_lo below system minimum; range short; continuous current at 100 km/h over cell rating"
+   },
+   {
+    "n_s": 68,
+    "n_p": 8,
+    "e_nom_kwh": 9.676127999999999,
+    "range_est_km": 72.37068355772807,
+    "pack_mass_kg": 54.01142857142858,
+    "cost_usd": 2477.0887679999996,
+    "payload_kg": 503.0885714285714,
+    "why": "OCV at soc_lo below system minimum; range short; continuous current at 100 km/h over cell rating"
+   },
+   {
+    "n_s": 72,
+    "n_p": 8,
+    "e_nom_kwh": 10.245312,
+    "range_est_km": 76.556895904297,
+    "pack_mass_kg": 57.188571428571436,
+    "cost_usd": 2622.799872,
+    "payload_kg": 499.9114285714286,
+    "why": "range short; continuous current at 100 km/h over cell rating"
+   },
+   {
+    "n_s": 76,
+    "n_p": 8,
+    "e_nom_kwh": 10.814495999999998,
+    "range_est_km": 80.77110457259606,
+    "pack_mass_kg": 60.36571428571429,
+    "cost_usd": 2768.5109759999996,
+    "payload_kg": 496.73428571428576,
+    "why": "range short; continuous current at 100 km/h over cell rating"
+   },
+   {
+    "n_s": 80,
+    "n_p": 8,
+    "e_nom_kwh": 11.38368,
+    "range_est_km": 84.98485699417849,
+    "pack_mass_kg": 63.54285714285715,
+    "cost_usd": 2914.22208,
+    "payload_kg": 493.55714285714294,
+    "why": "range short"
+   },
+   {
+    "n_s": 84,
+    "n_p": 8,
+    "e_nom_kwh": 11.952864,
+    "range_est_km": 89.1939858856962,
+    "pack_mass_kg": 66.72000000000001,
+    "cost_usd": 3059.933184,
+    "payload_kg": 490.3800000000001,
+    "why": "range short"
+   },
+   {
+    "n_s": 88,
+    "n_p": 8,
+    "e_nom_kwh": 12.522047999999998,
+    "range_est_km": 93.38842967724469,
+    "pack_mass_kg": 69.89714285714287,
+    "cost_usd": 3205.6442879999995,
+    "payload_kg": 487.20285714285706,
+    "why": "range short"
+   },
+   {
+    "n_s": 92,
+    "n_p": 8,
+    "e_nom_kwh": 13.091232,
+    "range_est_km": 97.57202304245308,
+    "pack_mass_kg": 73.07428571428572,
+    "cost_usd": 3351.355392,
+    "payload_kg": 484.02571428571423,
+    "why": "range short"
+   },
+   {
+    "n_s": 96,
+    "n_p": 8,
+    "e_nom_kwh": 13.660416,
+    "range_est_km": 101.74005186429238,
+    "pack_mass_kg": 76.25142857142858,
+    "cost_usd": 3497.066496,
+    "payload_kg": 480.8485714285714,
+    "why": "range short"
+   },
+   {
+    "n_s": 100,
+    "n_p": 8,
+    "e_nom_kwh": 14.229599999999998,
+    "range_est_km": 105.88027431506173,
+    "pack_mass_kg": 79.42857142857144,
+    "cost_usd": 3642.7775999999994,
+    "payload_kg": 477.6714285714286,
+    "why": "range short"
+   },
+   {
+    "n_s": 104,
+    "n_p": 8,
+    "e_nom_kwh": 14.798784,
+    "range_est_km": 109.99764957761495,
+    "pack_mass_kg": 82.6057142857143,
+    "cost_usd": 3788.488704,
+    "payload_kg": 474.49428571428575,
+    "why": "range short"
+   },
+   {
+    "n_s": 60,
+    "n_p": 10,
+    "e_nom_kwh": 10.672199999999998,
+    "range_est_km": 80.15556351946927,
+    "pack_mass_kg": 59.57142857142858,
+    "cost_usd": 2732.0831999999996,
+    "payload_kg": 497.52857142857147,
+    "why": "OCV at soc_lo below system minimum; range short; continuous current at 100 km/h over cell rating"
+   },
+   {
+    "n_s": 64,
+    "n_p": 10,
+    "e_nom_kwh": 11.38368,
+    "range_est_km": 85.3641555411897,
+    "pack_mass_kg": 63.54285714285715,
+    "cost_usd": 2914.22208,
+    "payload_kg": 493.55714285714294,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 68,
+    "n_p": 10,
+    "e_nom_kwh": 12.09516,
+    "range_est_km": 90.58084072437168,
+    "pack_mass_kg": 67.51428571428572,
+    "cost_usd": 3096.36096,
+    "payload_kg": 489.5857142857144,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 72,
+    "n_p": 10,
+    "e_nom_kwh": 12.80664,
+    "range_est_km": 95.81656380821173,
+    "pack_mass_kg": 71.4857142857143,
+    "cost_usd": 3278.49984,
+    "payload_kg": 485.61428571428564,
+    "why": "range short"
+   },
+   {
+    "n_s": 76,
+    "n_p": 10,
+    "e_nom_kwh": 13.51812,
+    "range_est_km": 101.06936825089504,
+    "pack_mass_kg": 75.45714285714287,
+    "cost_usd": 3460.63872,
+    "payload_kg": 481.6428571428571,
+    "why": "range short"
+   },
+   {
+    "n_s": 80,
+    "n_p": 10,
+    "e_nom_kwh": 14.229599999999998,
+    "range_est_km": 106.29191688887728,
+    "pack_mass_kg": 79.42857142857144,
+    "cost_usd": 3642.7775999999994,
+    "payload_kg": 477.6714285714286,
+    "why": "range short"
+   },
+   {
+    "n_s": 84,
+    "n_p": 10,
+    "e_nom_kwh": 14.94108,
+    "range_est_km": 111.47825676886465,
+    "pack_mass_kg": 83.4,
+    "cost_usd": 3824.91648,
+    "payload_kg": 473.70000000000005,
+    "why": "range short"
+   },
+   {
+    "n_s": 88,
+    "n_p": 10,
+    "e_nom_kwh": 15.65256,
+    "range_est_km": 116.62768857657784,
+    "pack_mass_kg": 87.37142857142858,
+    "cost_usd": 4007.05536,
+    "payload_kg": 469.7285714285715,
+    "why": "range short"
+   },
+   {
+    "n_s": 92,
+    "n_p": 10,
+    "e_nom_kwh": 16.36404,
+    "range_est_km": 121.72476049164167,
+    "pack_mass_kg": 91.34285714285716,
+    "cost_usd": 4189.19424,
+    "payload_kg": 465.75714285714275,
+    "why": "range short"
+   },
+   {
+    "n_s": 96,
+    "n_p": 10,
+    "e_nom_kwh": 17.07552,
+    "range_est_km": 126.77336770244209,
+    "pack_mass_kg": 95.31428571428572,
+    "cost_usd": 4371.33312,
+    "payload_kg": 461.7857142857142,
+    "why": "range short"
+   },
+   {
+    "n_s": 100,
+    "n_p": 10,
+    "e_nom_kwh": 17.787,
+    "range_est_km": 131.78290398743255,
+    "pack_mass_kg": 99.28571428571429,
+    "cost_usd": 4553.472,
+    "payload_kg": 457.8142857142857,
+    "why": "range short"
+   },
+   {
+    "n_s": 104,
+    "n_p": 10,
+    "e_nom_kwh": 18.49848,
+    "range_est_km": 136.766653172693,
+    "pack_mass_kg": 103.25714285714287,
+    "cost_usd": 4735.61088,
+    "payload_kg": 453.84285714285716,
+    "why": "range short"
+   },
+   {
+    "n_s": 60,
+    "n_p": 12,
+    "e_nom_kwh": 12.80664,
+    "range_est_km": 96.27546904612574,
+    "pack_mass_kg": 71.4857142857143,
+    "cost_usd": 3278.49984,
+    "payload_kg": 485.61428571428564,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 64,
+    "n_p": 12,
+    "e_nom_kwh": 13.660416,
+    "range_est_km": 102.501490278284,
+    "pack_mass_kg": 76.25142857142858,
+    "cost_usd": 3497.066496,
+    "payload_kg": 480.8485714285714,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 68,
+    "n_p": 12,
+    "e_nom_kwh": 14.514192,
+    "range_est_km": 108.7006422886613,
+    "pack_mass_kg": 81.01714285714287,
+    "cost_usd": 3715.633152,
+    "payload_kg": 476.08285714285716,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 72,
+    "n_p": 12,
+    "e_nom_kwh": 15.367968,
+    "range_est_km": 114.90269340507473,
+    "pack_mass_kg": 85.78285714285715,
+    "cost_usd": 3934.199808,
+    "payload_kg": 471.3171428571429,
+    "why": "range short"
+   },
+   {
+    "n_s": 76,
+    "n_p": 12,
+    "e_nom_kwh": 16.221743999999997,
+    "range_est_km": 121.07303809583834,
+    "pack_mass_kg": 90.54857142857145,
+    "cost_usd": 4152.766463999999,
+    "payload_kg": 466.55142857142846,
+    "why": "range short"
+   },
+   {
+    "n_s": 80,
+    "n_p": 12,
+    "e_nom_kwh": 17.07552,
+    "range_est_km": 127.17730794213679,
+    "pack_mass_kg": 95.31428571428572,
+    "cost_usd": 4371.33312,
+    "payload_kg": 461.7857142857142,
+    "why": "range short"
+   },
+   {
+    "n_s": 84,
+    "n_p": 12,
+    "e_nom_kwh": 17.929295999999997,
+    "range_est_km": 133.22750472929476,
+    "pack_mass_kg": 100.08000000000003,
+    "cost_usd": 4589.899775999999,
+    "payload_kg": 457.02,
+    "why": "range short"
+   },
+   {
+    "n_s": 88,
+    "n_p": 12,
+    "e_nom_kwh": 18.783072,
+    "range_est_km": 139.2432814294014,
+    "pack_mass_kg": 104.84571428571431,
+    "cost_usd": 4808.466432,
+    "payload_kg": 452.25428571428574,
+    "why": "range short"
+   },
+   {
+    "n_s": 92,
+    "n_p": 12,
+    "e_nom_kwh": 19.636847999999997,
+    "range_est_km": 145.2299883549641,
+    "pack_mass_kg": 109.61142857142859,
+    "cost_usd": 5027.033087999999,
+    "payload_kg": 447.4885714285715,
+    "why": "range short"
+   },
+   {
+    "n_s": 96,
+    "n_p": 12,
+    "e_nom_kwh": 20.490624,
+    "range_est_km": 151.187761951422,
+    "pack_mass_kg": 114.37714285714287,
+    "cost_usd": 5245.599744,
+    "payload_kg": 442.72285714285726,
+    "why": "range short"
+   },
+   {
+    "n_s": 100,
+    "n_p": 12,
+    "e_nom_kwh": 21.344399999999997,
+    "range_est_km": 157.11672833384716,
+    "pack_mass_kg": 119.14285714285715,
+    "cost_usd": 5464.166399999999,
+    "payload_kg": 437.9571428571428,
+    "why": "ok"
+   },
+   {
+    "n_s": 104,
+    "n_p": 12,
+    "e_nom_kwh": 22.198176,
+    "range_est_km": 163.01699481032836,
+    "pack_mass_kg": 123.90857142857145,
+    "cost_usd": 5682.733056,
+    "payload_kg": 433.19142857142856,
+    "why": "ok"
+   },
+   {
+    "n_s": 60,
+    "n_p": 14,
+    "e_nom_kwh": 14.94108,
+    "range_est_km": 112.27842704800666,
+    "pack_mass_kg": 83.4,
+    "cost_usd": 3824.91648,
+    "payload_kg": 473.70000000000005,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 64,
+    "n_p": 14,
+    "e_nom_kwh": 15.937151999999998,
+    "range_est_km": 119.42157946774088,
+    "pack_mass_kg": 88.96000000000001,
+    "cost_usd": 4079.9109119999994,
+    "payload_kg": 468.1400000000001,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 68,
+    "n_p": 14,
+    "e_nom_kwh": 16.933224,
+    "range_est_km": 126.49206249066546,
+    "pack_mass_kg": 94.52000000000001,
+    "cost_usd": 4334.905344,
+    "payload_kg": 462.5799999999999,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 72,
+    "n_p": 14,
+    "e_nom_kwh": 17.929295999999997,
+    "range_est_km": 133.5527958704156,
+    "pack_mass_kg": 100.08000000000003,
+    "cost_usd": 4589.899775999999,
+    "payload_kg": 457.02,
+    "why": "range short"
+   },
+   {
+    "n_s": 76,
+    "n_p": 14,
+    "e_nom_kwh": 18.925368,
+    "range_est_km": 140.59966892818403,
+    "pack_mass_kg": 105.64000000000001,
+    "cost_usd": 4844.894208,
+    "payload_kg": 451.46000000000004,
+    "why": "range short"
+   },
+   {
+    "n_s": 80,
+    "n_p": 14,
+    "e_nom_kwh": 19.921439999999997,
+    "range_est_km": 147.613915129619,
+    "pack_mass_kg": 111.20000000000002,
+    "cost_usd": 5099.888639999999,
+    "payload_kg": 445.9000000000001,
+    "why": "range short"
+   },
+   {
+    "n_s": 84,
+    "n_p": 14,
+    "e_nom_kwh": 20.917512,
+    "range_est_km": 154.5907083446672,
+    "pack_mass_kg": 116.76000000000003,
+    "cost_usd": 5354.883072,
+    "payload_kg": 440.3399999999999,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 14,
+    "e_nom_kwh": 21.913584,
+    "range_est_km": 161.53021778788755,
+    "pack_mass_kg": 122.32000000000002,
+    "cost_usd": 5609.877504,
+    "payload_kg": 434.78,
+    "why": "ok"
+   },
+   {
+    "n_s": 92,
+    "n_p": 14,
+    "e_nom_kwh": 22.909656,
+    "range_est_km": 168.43260257234033,
+    "pack_mass_kg": 127.88000000000001,
+    "cost_usd": 5864.871936,
+    "payload_kg": 429.22,
+    "why": "ok"
+   },
+   {
+    "n_s": 96,
+    "n_p": 14,
+    "e_nom_kwh": 23.905728,
+    "range_est_km": 175.298025612073,
+    "pack_mass_kg": 133.44000000000003,
+    "cost_usd": 6119.866368,
+    "payload_kg": 423.6600000000001,
+    "why": "ok"
+   },
+   {
+    "n_s": 100,
+    "n_p": 14,
+    "e_nom_kwh": 24.901799999999998,
+    "range_est_km": 182.12663627962868,
+    "pack_mass_kg": 139.00000000000003,
+    "cost_usd": 6374.8607999999995,
+    "payload_kg": 418.0999999999999,
+    "why": "ok"
+   },
+   {
+    "n_s": 104,
+    "n_p": 14,
+    "e_nom_kwh": 25.897872,
+    "range_est_km": 188.91855036985925,
+    "pack_mass_kg": 144.56000000000003,
+    "cost_usd": 6629.855232,
+    "payload_kg": 412.53999999999996,
+    "why": "ok"
+   },
+   {
+    "n_s": 60,
+    "n_p": 16,
+    "e_nom_kwh": 17.07552,
+    "range_est_km": 127.9927413676638,
+    "pack_mass_kg": 95.31428571428572,
+    "cost_usd": 4371.33312,
+    "payload_kg": 461.7857142857142,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 64,
+    "n_p": 16,
+    "e_nom_kwh": 18.213888,
+    "range_est_km": 135.97565410032058,
+    "pack_mass_kg": 101.66857142857144,
+    "cost_usd": 4662.755328,
+    "payload_kg": 455.43142857142857,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 68,
+    "n_p": 16,
+    "e_nom_kwh": 19.352255999999997,
+    "range_est_km": 143.93282224014246,
+    "pack_mass_kg": 108.02285714285716,
+    "cost_usd": 4954.177535999999,
+    "payload_kg": 449.0771428571429,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 72,
+    "n_p": 16,
+    "e_nom_kwh": 20.490624,
+    "range_est_km": 151.92485830187485,
+    "pack_mass_kg": 114.37714285714287,
+    "cost_usd": 5245.599744,
+    "payload_kg": 442.72285714285726,
+    "why": "range short"
+   },
+   {
+    "n_s": 76,
+    "n_p": 16,
+    "e_nom_kwh": 21.628991999999997,
+    "range_est_km": 159.90133467444304,
+    "pack_mass_kg": 120.73142857142858,
+    "cost_usd": 5537.021951999999,
+    "payload_kg": 436.3685714285714,
+    "why": "ok"
+   },
+   {
+    "n_s": 80,
+    "n_p": 16,
+    "e_nom_kwh": 22.76736,
+    "range_est_km": 167.83634116625726,
+    "pack_mass_kg": 127.0857142857143,
+    "cost_usd": 5828.44416,
+    "payload_kg": 430.01428571428573,
+    "why": "ok"
+   },
+   {
+    "n_s": 84,
+    "n_p": 16,
+    "e_nom_kwh": 23.905728,
+    "range_est_km": 175.7248625688118,
+    "pack_mass_kg": 133.44000000000003,
+    "cost_usd": 6119.866368,
+    "payload_kg": 423.6600000000001,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 16,
+    "e_nom_kwh": 25.044095999999996,
+    "range_est_km": 183.56711553513998,
+    "pack_mass_kg": 139.79428571428573,
+    "cost_usd": 6411.288575999999,
+    "payload_kg": 417.3057142857142,
+    "why": "ok"
+   },
+   {
+    "n_s": 92,
+    "n_p": 16,
+    "e_nom_kwh": 26.182464,
+    "range_est_km": 191.3632644201815,
+    "pack_mass_kg": 146.14857142857144,
+    "cost_usd": 6702.710784,
+    "payload_kg": 410.95142857142855,
+    "why": "ok"
+   },
+   {
+    "n_s": 96,
+    "n_p": 16,
+    "e_nom_kwh": 27.320832,
+    "range_est_km": 199.11335997501072,
+    "pack_mass_kg": 152.50285714285715,
+    "cost_usd": 6994.132992,
+    "payload_kg": 404.5971428571429,
+    "why": "ok"
+   },
+   {
+    "n_s": 100,
+    "n_p": 16,
+    "e_nom_kwh": 28.459199999999996,
+    "range_est_km": 206.81760207425106,
+    "pack_mass_kg": 158.8571428571429,
+    "cost_usd": 7285.555199999999,
+    "payload_kg": 398.24285714285725,
+    "why": "ok"
+   },
+   {
+    "n_s": 104,
+    "n_p": 16,
+    "e_nom_kwh": 29.597568,
+    "range_est_km": 214.47640363813625,
+    "pack_mass_kg": 165.2114285714286,
+    "cost_usd": 7576.977408,
+    "payload_kg": 391.88857142857137,
+    "why": "ok"
+   },
+   {
+    "n_s": 60,
+    "n_p": 18,
+    "e_nom_kwh": 19.20996,
+    "range_est_km": 143.4347813129948,
+    "pack_mass_kg": 107.22857142857144,
+    "cost_usd": 4917.74976,
+    "payload_kg": 449.8714285714286,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 64,
+    "n_p": 18,
+    "e_nom_kwh": 20.490624,
+    "range_est_km": 152.33819762001536,
+    "pack_mass_kg": 114.37714285714287,
+    "cost_usd": 5245.599744,
+    "payload_kg": 442.72285714285726,
+    "why": "OCV at soc_lo below system minimum; range short"
+   },
+   {
+    "n_s": 68,
+    "n_p": 18,
+    "e_nom_kwh": 21.771288000000002,
+    "range_est_km": 161.2128934453269,
+    "pack_mass_kg": 121.52571428571432,
+    "cost_usd": 5573.4497280000005,
+    "payload_kg": 435.5742857142857,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 72,
+    "n_p": 18,
+    "e_nom_kwh": 23.051951999999996,
+    "range_est_km": 170.1282654313007,
+    "pack_mass_kg": 128.67428571428573,
+    "cost_usd": 5901.299711999999,
+    "payload_kg": 428.4257142857143,
+    "why": "ok"
+   },
+   {
+    "n_s": 76,
+    "n_p": 18,
+    "e_nom_kwh": 24.332615999999998,
+    "range_est_km": 179.0162603275197,
+    "pack_mass_kg": 135.82285714285717,
+    "cost_usd": 6229.1496959999995,
+    "payload_kg": 421.27714285714274,
+    "why": "ok"
+   },
+   {
+    "n_s": 80,
+    "n_p": 18,
+    "e_nom_kwh": 25.61328,
+    "range_est_km": 187.85302972837803,
+    "pack_mass_kg": 142.9714285714286,
+    "cost_usd": 6556.99968,
+    "payload_kg": 414.1285714285714,
+    "why": "ok"
+   },
+   {
+    "n_s": 84,
+    "n_p": 18,
+    "e_nom_kwh": 26.893944,
+    "range_est_km": 196.6332969976049,
+    "pack_mass_kg": 150.12,
+    "cost_usd": 6884.849664,
+    "payload_kg": 406.98,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 18,
+    "e_nom_kwh": 28.174608,
+    "range_est_km": 205.35715225423579,
+    "pack_mass_kg": 157.26857142857145,
+    "cost_usd": 7212.699648,
+    "payload_kg": 399.83142857142866,
+    "why": "ok"
+   },
+   {
+    "n_s": 92,
+    "n_p": 18,
+    "e_nom_kwh": 29.455271999999997,
+    "range_est_km": 214.02518278510325,
+    "pack_mass_kg": 164.4171428571429,
+    "cost_usd": 7540.549631999999,
+    "payload_kg": 392.6828571428571,
+    "why": "ok"
+   },
+   {
+    "n_s": 96,
+    "n_p": 18,
+    "e_nom_kwh": 30.735936,
+    "range_est_km": 222.6377309998187,
+    "pack_mass_kg": 171.5657142857143,
+    "cost_usd": 7868.399616,
+    "payload_kg": 385.5342857142857,
+    "why": "ok"
+   },
+   {
+    "n_s": 100,
+    "n_p": 18,
+    "e_nom_kwh": 32.0166,
+    "range_est_km": 231.1950755226312,
+    "pack_mass_kg": 178.71428571428575,
+    "cost_usd": 8196.2496,
+    "payload_kg": 378.38571428571436,
+    "why": "ok"
+   },
+   {
+    "n_s": 104,
+    "n_p": 18,
+    "e_nom_kwh": 33.297264,
+    "range_est_km": 239.6974901579798,
+    "pack_mass_kg": 185.86285714285717,
+    "cost_usd": 8524.099584,
+    "payload_kg": 371.23714285714277,
+    "why": "ok"
+   },
+   {
+    "n_s": 60,
+    "n_p": 20,
+    "e_nom_kwh": 21.344399999999997,
+    "range_est_km": 158.75202663394253,
+    "pack_mass_kg": 119.14285714285715,
+    "cost_usd": 5464.166399999999,
+    "payload_kg": 437.9571428571428,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 64,
+    "n_p": 20,
+    "e_nom_kwh": 22.76736,
+    "range_est_km": 168.56746272548776,
+    "pack_mass_kg": 127.0857142857143,
+    "cost_usd": 5828.44416,
+    "payload_kg": 430.01428571428573,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 68,
+    "n_p": 20,
+    "e_nom_kwh": 24.19032,
+    "range_est_km": 178.34375824921582,
+    "pack_mass_kg": 135.02857142857144,
+    "cost_usd": 6192.72192,
+    "payload_kg": 422.07142857142867,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 72,
+    "n_p": 20,
+    "e_nom_kwh": 25.61328,
+    "range_est_km": 188.1652736717535,
+    "pack_mass_kg": 142.9714285714286,
+    "cost_usd": 6556.99968,
+    "payload_kg": 414.1285714285714,
+    "why": "ok"
+   },
+   {
+    "n_s": 76,
+    "n_p": 20,
+    "e_nom_kwh": 27.03624,
+    "range_est_km": 197.94671781331022,
+    "pack_mass_kg": 150.91428571428574,
+    "cost_usd": 6921.27744,
+    "payload_kg": 406.1857142857143,
+    "why": "ok"
+   },
+   {
+    "n_s": 80,
+    "n_p": 20,
+    "e_nom_kwh": 28.459199999999996,
+    "range_est_km": 207.6660390406959,
+    "pack_mass_kg": 158.8571428571429,
+    "cost_usd": 7285.555199999999,
+    "payload_kg": 398.24285714285725,
+    "why": "ok"
+   },
+   {
+    "n_s": 84,
+    "n_p": 20,
+    "e_nom_kwh": 29.88216,
+    "range_est_km": 217.31831909742849,
+    "pack_mass_kg": 166.8,
+    "cost_usd": 7649.83296,
+    "payload_kg": 390.29999999999995,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 20,
+    "e_nom_kwh": 31.30512,
+    "range_est_km": 226.90397391263045,
+    "pack_mass_kg": 174.74285714285716,
+    "cost_usd": 8014.11072,
+    "payload_kg": 382.3571428571429,
+    "why": "ok"
+   },
+   {
+    "n_s": 92,
+    "n_p": 20,
+    "e_nom_kwh": 32.72808,
+    "range_est_km": 236.42339551055233,
+    "pack_mass_kg": 182.6857142857143,
+    "cost_usd": 8378.38848,
+    "payload_kg": 374.4142857142856,
+    "why": "ok"
+   },
+   {
+    "n_s": 96,
+    "n_p": 20,
+    "e_nom_kwh": 34.15104,
+    "range_est_km": 245.87692211709995,
+    "pack_mass_kg": 190.62857142857143,
+    "cost_usd": 8742.66624,
+    "payload_kg": 366.47142857142853,
+    "why": "ok"
+   },
+   {
+    "n_s": 100,
+    "n_p": 20,
+    "e_nom_kwh": 35.574,
+    "range_est_km": 255.26470997278813,
+    "pack_mass_kg": 198.57142857142858,
+    "cost_usd": 9106.944,
+    "payload_kg": 358.52857142857147,
+    "why": "ok"
+   },
+   {
+    "n_s": 104,
+    "n_p": 20,
+    "e_nom_kwh": 36.99696,
+    "range_est_km": 264.5873315422149,
+    "pack_mass_kg": 206.51428571428573,
+    "cost_usd": 9471.22176,
+    "payload_kg": 350.5857142857144,
+    "why": "ok"
+   },
+   {
+    "n_s": 60,
+    "n_p": 22,
+    "e_nom_kwh": 23.47884,
+    "range_est_km": 173.9525138426401,
+    "pack_mass_kg": 131.05714285714288,
+    "cost_usd": 6010.58304,
+    "payload_kg": 426.0428571428572,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 64,
+    "n_p": 22,
+    "e_nom_kwh": 25.044095999999996,
+    "range_est_km": 184.6649878624895,
+    "pack_mass_kg": 139.79428571428573,
+    "cost_usd": 6411.288575999999,
+    "payload_kg": 417.3057142857142,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 68,
+    "n_p": 22,
+    "e_nom_kwh": 26.609351999999998,
+    "range_est_km": 195.32708436029546,
+    "pack_mass_kg": 148.5314285714286,
+    "cost_usd": 6811.994111999999,
+    "payload_kg": 408.56857142857143,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 72,
+    "n_p": 22,
+    "e_nom_kwh": 28.174608,
+    "range_est_km": 206.03727701984332,
+    "pack_mass_kg": 157.26857142857145,
+    "cost_usd": 7212.699648,
+    "payload_kg": 399.83142857142866,
+    "why": "ok"
+   },
+   {
+    "n_s": 76,
+    "n_p": 22,
+    "e_nom_kwh": 29.739863999999997,
+    "range_est_km": 216.69437564622189,
+    "pack_mass_kg": 166.0057142857143,
+    "cost_usd": 7613.405183999999,
+    "payload_kg": 391.09428571428566,
+    "why": "ok"
+   },
+   {
+    "n_s": 80,
+    "n_p": 22,
+    "e_nom_kwh": 31.30512,
+    "range_est_km": 227.27843147220963,
+    "pack_mass_kg": 174.74285714285716,
+    "cost_usd": 8014.11072,
+    "payload_kg": 382.3571428571429,
+    "why": "ok"
+   },
+   {
+    "n_s": 84,
+    "n_p": 22,
+    "e_nom_kwh": 32.87037599999999,
+    "range_est_km": 237.7840993878309,
+    "pack_mass_kg": 183.48000000000002,
+    "cost_usd": 8414.816255999998,
+    "payload_kg": 373.6199999999999,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 22,
+    "e_nom_kwh": 34.435632,
+    "range_est_km": 248.21179129668212,
+    "pack_mass_kg": 192.2171428571429,
+    "cost_usd": 8815.521792,
+    "payload_kg": 364.8828571428571,
+    "why": "ok"
+   },
+   {
+    "n_s": 92,
+    "n_p": 22,
+    "e_nom_kwh": 36.000887999999996,
+    "range_est_km": 258.56178110150444,
+    "pack_mass_kg": 200.95428571428573,
+    "cost_usd": 9216.227327999999,
+    "payload_kg": 356.14571428571435,
+    "why": "ok"
+   },
+   {
+    "n_s": 96,
+    "n_p": 22,
+    "e_nom_kwh": 37.566144,
+    "range_est_km": 268.8348555287143,
+    "pack_mass_kg": 209.69142857142862,
+    "cost_usd": 9616.932864,
+    "payload_kg": 347.40857142857135,
+    "why": "ok"
+   },
+   {
+    "n_s": 100,
+    "n_p": 22,
+    "e_nom_kwh": 39.1314,
+    "range_est_km": 279.0315692945392,
+    "pack_mass_kg": 218.42857142857144,
+    "cost_usd": 10017.6384,
+    "payload_kg": 338.6714285714286,
+    "why": "ok"
+   },
+   {
+    "n_s": 104,
+    "n_p": 22,
+    "e_nom_kwh": 40.696656,
+    "range_est_km": 289.1525584525433,
+    "pack_mass_kg": 227.16571428571433,
+    "cost_usd": 10418.343936,
+    "payload_kg": 329.9342857142856,
+    "why": "ok"
+   },
+   {
+    "n_s": 60,
+    "n_p": 24,
+    "e_nom_kwh": 25.61328,
+    "range_est_km": 189.03741669412102,
+    "pack_mass_kg": 142.9714285714286,
+    "cost_usd": 6556.99968,
+    "payload_kg": 414.1285714285714,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 64,
+    "n_p": 24,
+    "e_nom_kwh": 27.320832,
+    "range_est_km": 200.63190422298194,
+    "pack_mass_kg": 152.50285714285715,
+    "cost_usd": 6994.132992,
+    "payload_kg": 404.5971428571429,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 68,
+    "n_p": 24,
+    "e_nom_kwh": 29.028384,
+    "range_est_km": 212.1637608657522,
+    "pack_mass_kg": 162.03428571428574,
+    "cost_usd": 7431.266304,
+    "payload_kg": 395.0657142857142,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 72,
+    "n_p": 24,
+    "e_nom_kwh": 30.735936,
+    "range_est_km": 223.7464891105591,
+    "pack_mass_kg": 171.5657142857143,
+    "cost_usd": 7868.399616,
+    "payload_kg": 385.5342857142857,
+    "why": "ok"
+   },
+   {
+    "n_s": 76,
+    "n_p": 24,
+    "e_nom_kwh": 32.443487999999995,
+    "range_est_km": 235.26245761259162,
+    "pack_mass_kg": 181.0971428571429,
+    "cost_usd": 8305.532927999999,
+    "payload_kg": 376.002857142857,
+    "why": "ok"
+   },
+   {
+    "n_s": 80,
+    "n_p": 24,
+    "e_nom_kwh": 34.15104,
+    "range_est_km": 246.6933175866596,
+    "pack_mass_kg": 190.62857142857143,
+    "cost_usd": 8742.66624,
+    "payload_kg": 366.47142857142853,
+    "why": "ok"
+   },
+   {
+    "n_s": 84,
+    "n_p": 24,
+    "e_nom_kwh": 35.858591999999994,
+    "range_est_km": 258.03338202764604,
+    "pack_mass_kg": 200.16000000000005,
+    "cost_usd": 9179.799551999999,
+    "payload_kg": 356.94000000000005,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 24,
+    "e_nom_kwh": 37.566144,
+    "range_est_km": 269.2835217480573,
+    "pack_mass_kg": 209.69142857142862,
+    "cost_usd": 9616.932864,
+    "payload_kg": 347.40857142857135,
+    "why": "ok"
+   },
+   {
+    "n_s": 92,
+    "n_p": 24,
+    "e_nom_kwh": 39.273695999999994,
+    "range_est_km": 280.4445142853515,
+    "pack_mass_kg": 219.22285714285718,
+    "cost_usd": 10054.066175999998,
+    "payload_kg": 337.87714285714287,
+    "why": "ok"
+   },
+   {
+    "n_s": 96,
+    "n_p": 24,
+    "e_nom_kwh": 40.981248,
+    "range_est_km": 291.5171779684498,
+    "pack_mass_kg": 228.75428571428574,
+    "cost_usd": 10491.199488,
+    "payload_kg": 328.34571428571417,
+    "why": "ok"
+   },
+   {
+    "n_s": 100,
+    "n_p": 24,
+    "e_nom_kwh": 42.68879999999999,
+    "range_est_km": 302.5020808706221,
+    "pack_mass_kg": 238.2857142857143,
+    "cost_usd": 10928.332799999998,
+    "payload_kg": 318.8142857142857,
+    "why": "ok"
+   },
+   {
+    "n_s": 104,
+    "n_p": 24,
+    "e_nom_kwh": 44.396352,
+    "range_est_km": 313.3997051216007,
+    "pack_mass_kg": 247.8171428571429,
+    "cost_usd": 11365.466112,
+    "payload_kg": 309.2828571428572,
+    "why": "ok"
+   },
+   {
+    "n_s": 60,
+    "n_p": 26,
+    "e_nom_kwh": 27.747719999999997,
+    "range_est_km": 204.00747090080142,
+    "pack_mass_kg": 154.88571428571433,
+    "cost_usd": 7103.416319999999,
+    "payload_kg": 402.2142857142858,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 64,
+    "n_p": 26,
+    "e_nom_kwh": 29.597568,
+    "range_est_km": 216.46927999121888,
+    "pack_mass_kg": 165.2114285714286,
+    "cost_usd": 7576.977408,
+    "payload_kg": 391.88857142857137,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 68,
+    "n_p": 26,
+    "e_nom_kwh": 31.447415999999997,
+    "range_est_km": 228.85612698423765,
+    "pack_mass_kg": 175.53714285714287,
+    "cost_usd": 8050.538495999999,
+    "payload_kg": 381.5628571428572,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 72,
+    "n_p": 26,
+    "e_nom_kwh": 33.297264,
+    "range_est_km": 241.2953031659127,
+    "pack_mass_kg": 185.86285714285717,
+    "cost_usd": 8524.099584,
+    "payload_kg": 371.23714285714277,
+    "why": "ok"
+   },
+   {
+    "n_s": 76,
+    "n_p": 26,
+    "e_nom_kwh": 35.147112,
+    "range_est_km": 253.65302615879637,
+    "pack_mass_kg": 196.18857142857146,
+    "cost_usd": 8997.660672,
+    "payload_kg": 360.9114285714286,
+    "why": "ok"
+   },
+   {
+    "n_s": 80,
+    "n_p": 26,
+    "e_nom_kwh": 36.99696,
+    "range_est_km": 265.9127654287739,
+    "pack_mass_kg": 206.51428571428573,
+    "cost_usd": 9471.22176,
+    "payload_kg": 350.5857142857144,
+    "why": "ok"
+   },
+   {
+    "n_s": 84,
+    "n_p": 26,
+    "e_nom_kwh": 38.846807999999996,
+    "range_est_km": 278.06932529474824,
+    "pack_mass_kg": 216.84000000000003,
+    "cost_usd": 9944.782847999999,
+    "payload_kg": 340.26,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 26,
+    "e_nom_kwh": 40.696656,
+    "range_est_km": 290.12365517300464,
+    "pack_mass_kg": 227.16571428571433,
+    "cost_usd": 10418.343936,
+    "payload_kg": 329.9342857142856,
+    "why": "ok"
+   },
+   {
+    "n_s": 92,
+    "n_p": 26,
+    "e_nom_kwh": 42.546504,
+    "range_est_km": 302.07660927585596,
+    "pack_mass_kg": 237.49142857142863,
+    "cost_usd": 10891.905024,
+    "payload_kg": 319.6085714285714,
+    "why": "ok"
+   },
+   {
+    "n_s": 96,
+    "n_p": 26,
+    "e_nom_kwh": 44.396352,
+    "range_est_km": 313.92879591256917,
+    "pack_mass_kg": 247.8171428571429,
+    "cost_usd": 11365.466112,
+    "payload_kg": 309.2828571428572,
+    "why": "ok"
+   },
+   {
+    "n_s": 100,
+    "n_p": 26,
+    "e_nom_kwh": 46.246199999999995,
+    "range_est_km": 325.68052117682197,
+    "pack_mass_kg": 258.14285714285717,
+    "cost_usd": 11839.027199999999,
+    "payload_kg": 298.9571428571428,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 104,
+    "n_p": 26,
+    "e_nom_kwh": 48.096047999999996,
+    "range_est_km": 337.33081975820556,
+    "pack_mass_kg": 268.46857142857147,
+    "cost_usd": 12312.588287999999,
+    "payload_kg": 288.6314285714286,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 60,
+    "n_p": 28,
+    "e_nom_kwh": 29.88216,
+    "range_est_km": 218.86387825501163,
+    "pack_mass_kg": 166.8,
+    "cost_usd": 7649.83296,
+    "payload_kg": 390.29999999999995,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 64,
+    "n_p": 28,
+    "e_nom_kwh": 31.874303999999995,
+    "range_est_km": 232.1791522349738,
+    "pack_mass_kg": 177.92000000000002,
+    "cost_usd": 8159.821823999999,
+    "payload_kg": 379.18000000000006,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 68,
+    "n_p": 28,
+    "e_nom_kwh": 33.866448,
+    "range_est_km": 245.40598204804687,
+    "pack_mass_kg": 189.04000000000002,
+    "cost_usd": 8669.810688,
+    "payload_kg": 368.05999999999995,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 72,
+    "n_p": 28,
+    "e_nom_kwh": 35.858591999999994,
+    "range_est_km": 258.68526604859625,
+    "pack_mass_kg": 200.16000000000005,
+    "cost_usd": 9179.799551999999,
+    "payload_kg": 356.94000000000005,
+    "why": "ok"
+   },
+   {
+    "n_s": 76,
+    "n_p": 28,
+    "e_nom_kwh": 37.850736,
+    "range_est_km": 271.86819249874367,
+    "pack_mass_kg": 211.28000000000003,
+    "cost_usd": 9689.788416,
+    "payload_kg": 345.81999999999994,
+    "why": "ok"
+   },
+   {
+    "n_s": 80,
+    "n_p": 28,
+    "e_nom_kwh": 39.842879999999994,
+    "range_est_km": 284.9401281568069,
+    "pack_mass_kg": 222.40000000000003,
+    "cost_usd": 10199.777279999998,
+    "payload_kg": 334.70000000000005,
+    "why": "ok"
+   },
+   {
+    "n_s": 84,
+    "n_p": 28,
+    "e_nom_kwh": 41.835024,
+    "range_est_km": 297.89581100156255,
+    "pack_mass_kg": 233.52000000000007,
+    "cost_usd": 10709.766144,
+    "payload_kg": 323.5799999999999,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 28,
+    "e_nom_kwh": 43.827168,
+    "range_est_km": 310.73605410018206,
+    "pack_mass_kg": 244.64000000000004,
+    "cost_usd": 11219.755008,
+    "payload_kg": 312.46000000000004,
+    "why": "ok"
+   },
+   {
+    "n_s": 92,
+    "n_p": 28,
+    "e_nom_kwh": 45.819312,
+    "range_est_km": 323.46146200599975,
+    "pack_mass_kg": 255.76000000000002,
+    "cost_usd": 11729.743872,
+    "payload_kg": 301.3399999999999,
+    "why": "ok"
+   },
+   {
+    "n_s": 96,
+    "n_p": 28,
+    "e_nom_kwh": 47.811456,
+    "range_est_km": 336.0711232819665,
+    "pack_mass_kg": 266.88000000000005,
+    "cost_usd": 12239.732736,
+    "payload_kg": 290.22,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 100,
+    "n_p": 28,
+    "e_nom_kwh": 49.803599999999996,
+    "range_est_km": 348.5671457787651,
+    "pack_mass_kg": 278.00000000000006,
+    "cost_usd": 12749.721599999999,
+    "payload_kg": 279.0999999999999,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 104,
+    "n_p": 28,
+    "e_nom_kwh": 51.795744,
+    "range_est_km": 360.9512152334617,
+    "pack_mass_kg": 289.12000000000006,
+    "cost_usd": 13259.710464,
+    "payload_kg": 267.98,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 60,
+    "n_p": 30,
+    "e_nom_kwh": 32.0166,
+    "range_est_km": 233.6082085945398,
+    "pack_mass_kg": 178.71428571428575,
+    "cost_usd": 8196.2496,
+    "payload_kg": 378.38571428571436,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 64,
+    "n_p": 30,
+    "e_nom_kwh": 34.15104,
+    "range_est_km": 247.7628382664249,
+    "pack_mass_kg": 190.62857142857143,
+    "cost_usd": 8742.66624,
+    "payload_kg": 366.47142857142853,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 68,
+    "n_p": 30,
+    "e_nom_kwh": 36.28547999999999,
+    "range_est_km": 261.8145318783754,
+    "pack_mass_kg": 202.54285714285714,
+    "cost_usd": 9289.082879999998,
+    "payload_kg": 354.55714285714294,
+    "why": "OCV at soc_lo below system minimum"
+   },
+   {
+    "n_s": 72,
+    "n_p": 30,
+    "e_nom_kwh": 38.41992,
+    "range_est_km": 275.9184858845384,
+    "pack_mass_kg": 214.45714285714288,
+    "cost_usd": 9835.49952,
+    "payload_kg": 342.6428571428571,
+    "why": "ok"
+   },
+   {
+    "n_s": 76,
+    "n_p": 30,
+    "e_nom_kwh": 40.55436,
+    "range_est_km": 289.9108708252006,
+    "pack_mass_kg": 226.3714285714286,
+    "cost_usd": 10381.91616,
+    "payload_kg": 330.7285714285715,
+    "why": "ok"
+   },
+   {
+    "n_s": 80,
+    "n_p": 30,
+    "e_nom_kwh": 42.68879999999999,
+    "range_est_km": 303.7785506978435,
+    "pack_mass_kg": 238.2857142857143,
+    "cost_usd": 10928.332799999998,
+    "payload_kg": 318.8142857142857,
+    "why": "ok"
+   },
+   {
+    "n_s": 84,
+    "n_p": 30,
+    "e_nom_kwh": 44.82324,
+    "range_est_km": 317.5157482947012,
+    "pack_mass_kg": 250.20000000000005,
+    "cost_usd": 11474.74944,
+    "payload_kg": 306.9000000000001,
+    "why": "ok"
+   },
+   {
+    "n_s": 88,
+    "n_p": 30,
+    "e_nom_kwh": 46.95768,
+    "range_est_km": 331.1225113624175,
+    "pack_mass_kg": 262.11428571428576,
+    "cost_usd": 12021.16608,
+    "payload_kg": 294.98571428571427,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 92,
+    "n_p": 30,
+    "e_nom_kwh": 49.092119999999994,
+    "range_est_km": 344.59879518280565,
+    "pack_mass_kg": 274.02857142857147,
+    "cost_usd": 12567.582719999999,
+    "payload_kg": 283.07142857142844,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 96,
+    "n_p": 30,
+    "e_nom_kwh": 51.22656,
+    "range_est_km": 357.9479519121893,
+    "pack_mass_kg": 285.9428571428572,
+    "cost_usd": 13113.99936,
+    "payload_kg": 271.15714285714284,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 100,
+    "n_p": 30,
+    "e_nom_kwh": 53.361,
+    "range_est_km": 371.16992704267733,
+    "pack_mass_kg": 297.8571428571429,
+    "cost_usd": 13660.416,
+    "payload_kg": 259.24285714285725,
+    "why": "payload < 4 adults"
+   },
+   {
+    "n_s": 104,
+    "n_p": 30,
+    "e_nom_kwh": 55.495439999999995,
+    "range_est_km": 384.2657977680298,
+    "pack_mass_kg": 309.77142857142866,
+    "cost_usd": 14206.832639999999,
+    "payload_kg": 247.32857142857142,
+    "why": "payload < 4 adults"
+   }
+  ]
+ },
+ "n_feasible": {
+  "LFP": 8,
+  "NMC": 69
+ },
+ "n_evaluated": {
+  "LFP": 54,
+  "NMC": 144
+ }
+}

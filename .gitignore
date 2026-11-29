@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+data/*
+!data/README.md
+results/cache/*
+!results/cache/lfp_prada_2rc.json
+results/can/
+*.zip
+matlab/out/
+matlab/returned/
+matlab/data/
+octave-workspace
